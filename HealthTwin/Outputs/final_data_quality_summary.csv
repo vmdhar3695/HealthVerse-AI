@@ -1,0 +1,12 @@
+METRIC,RESULT
+Total Observation Records,299255.0
+Original Dataset Columns,8.0
+Unique Patients,1171.0
+Unique Health Parameters,129.0
+Missing Cells,43098.0
+Missing Data Percentage,1.8
+Duplicate Records,0.0
+Missing Encounter IDs,30363.0
+Missing Units,12735.0
+Missing Values,0.0
+Potential Creatinine Outliers,24.0

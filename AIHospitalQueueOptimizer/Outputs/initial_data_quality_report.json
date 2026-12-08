@@ -1,0 +1,254 @@
+{
+    "CheckBloodPressure.csv": {
+        "rows": 112,
+        "columns_count": 8,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Check Blood Pressure Arrival Time",
+            "Exiting Time",
+            "Waiting Time (min)",
+            "Queue Count Before Processing",
+            "Queue Count After Processing",
+            "Queue Difference"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Check Blood Pressure Arrival Time": 0,
+            "Exiting Time": 0,
+            "Waiting Time (min)": 0,
+            "Queue Count Before Processing": 0,
+            "Queue Count After Processing": 0,
+            "Queue Difference": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 8663
+    },
+    "CheckPatientType.csv": {
+        "rows": 242,
+        "columns_count": 8,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Queue Ticket Machine Arrival Time",
+            "Exiting Time",
+            "Waiting Time (min)",
+            "Queue Count Before Processing",
+            "Queue Count After Processing",
+            "Queue Difference"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Queue Ticket Machine Arrival Time": 0,
+            "Exiting Time": 0,
+            "Waiting Time (min)": 0,
+            "Queue Count Before Processing": 0,
+            "Queue Count After Processing": 0,
+            "Queue Difference": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 19008
+    },
+    "Fill_Information.csv": {
+        "rows": 14,
+        "columns_count": 8,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Fill Information Arrival Time",
+            "Exiting Time",
+            "Waiting Time (min)",
+            "Queue Count Before Processing",
+            "Queue Count After Processing",
+            "Queue Difference"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Fill Information Arrival Time": 0,
+            "Exiting Time": 0,
+            "Waiting Time (min)": 0,
+            "Queue Count Before Processing": 0,
+            "Queue Count After Processing": 0,
+            "Queue Difference": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 1244
+    },
+    "MedicalRecord1.csv": {
+        "rows": 84,
+        "columns_count": 10,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Medical Records 1 Arrival Time",
+            "Exiting Time",
+            "Waiting Time (min)",
+            "Resource Used",
+            "Utilization %",
+            "Queue Count Before Processing",
+            "Queue Count After Processing",
+            "Queue Difference"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Medical Records 1 Arrival Time": 0,
+            "Exiting Time": 0,
+            "Waiting Time (min)": 0,
+            "Resource Used": 0,
+            "Utilization %": 0,
+            "Queue Count Before Processing": 0,
+            "Queue Count After Processing": 0,
+            "Queue Difference": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 9409
+    },
+    "MedicalRecord2.csv": {
+        "rows": 28,
+        "columns_count": 10,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Medical Records 2 Arrival Time",
+            "Exiting Time",
+            "Waiting Time (min)",
+            "Resource Used",
+            "Utilization %",
+            "Queue Count Before Processing",
+            "Queue Count After Processing",
+            "Queue Difference"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Medical Records 2 Arrival Time": 0,
+            "Exiting Time": 0,
+            "Waiting Time (min)": 0,
+            "Resource Used": 0,
+            "Utilization %": 0,
+            "Queue Count Before Processing": 0,
+            "Queue Count After Processing": 0,
+            "Queue Difference": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 3266
+    },
+    "MedicalRecord3.csv": {
+        "rows": 10,
+        "columns_count": 10,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Medical Records 3 Arrival Time",
+            "Exiting Time",
+            "Waiting Time (min)",
+            "Resource Used",
+            "Utilization %",
+            "Queue Count Before Processing",
+            "Queue Count After Processing",
+            "Queue Difference"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Medical Records 3 Arrival Time": 0,
+            "Exiting Time": 0,
+            "Waiting Time (min)": 0,
+            "Resource Used": 0,
+            "Utilization %": 0,
+            "Queue Count Before Processing": 0,
+            "Queue Count After Processing": 0,
+            "Queue Difference": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 1305
+    },
+    "MedicalRecord4.csv": {
+        "rows": 117,
+        "columns_count": 10,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Medical Records 4 Arrival Time",
+            "Exiting Time",
+            "Waiting Time (min)",
+            "Resource Used",
+            "Utilization %",
+            "Queue Count Before Processing",
+            "Queue Count After Processing",
+            "Queue Difference"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Medical Records 4 Arrival Time": 0,
+            "Exiting Time": 0,
+            "Waiting Time (min)": 0,
+            "Resource Used": 0,
+            "Utilization %": 0,
+            "Queue Count Before Processing": 0,
+            "Queue Count After Processing": 0,
+            "Queue Difference": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 12797
+    },
+    "OutPatientDepartment.csv": {
+        "rows": 236,
+        "columns_count": 7,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Exiting Time",
+            "Length of Stay (min)",
+            "LOS without Queues (min)",
+            "Satisfaction %",
+            "New Patient?"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Exiting Time": 0,
+            "Length of Stay (min)": 0,
+            "LOS without Queues (min)": 0,
+            "Satisfaction %": 0,
+            "New Patient?": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 20139
+    },
+    "Triage.csv": {
+        "rows": 112,
+        "columns_count": 10,
+        "columns": [
+            "Patient ID",
+            "Patient Type",
+            "Triage Arrival Time",
+            "Triage Exiting Time",
+            "Waiting Time Triage (min)",
+            "Resourse Used",
+            "Utilization %",
+            "Queue Count Before Processing",
+            "Queue Count After Processing",
+            "Queue Difference"
+        ],
+        "missing_values": {
+            "Patient ID": 0,
+            "Patient Type": 0,
+            "Triage Arrival Time": 0,
+            "Triage Exiting Time": 0,
+            "Waiting Time Triage (min)": 0,
+            "Resourse Used": 0,
+            "Utilization %": 0,
+            "Queue Count Before Processing": 0,
+            "Queue Count After Processing": 0,
+            "Queue Difference": 0
+        },
+        "duplicate_rows": 0,
+        "file_size_bytes": 12807
+    }
+}

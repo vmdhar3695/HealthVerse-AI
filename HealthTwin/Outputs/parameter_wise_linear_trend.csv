@@ -1,0 +1,9 @@
+DESCRIPTION,Decreasing,Increasing,Stable
+Body Mass Index,284,560,285
+Creatinine,242,140,22
+Diastolic Blood Pressure,597,573,1
+Glucose,201,203,0
+Heart rate,609,561,1
+Hemoglobin A1c/Hemoglobin.total in Blood,167,146,18
+Systolic Blood Pressure,589,579,3
+Total Cholesterol,340,353,1

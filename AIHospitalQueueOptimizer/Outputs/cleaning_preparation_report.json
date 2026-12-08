@@ -1,0 +1,83 @@
+{
+    "CheckBloodPressure.csv": {
+        "original_rows": 112,
+        "saved_rows": 112,
+        "columns": 8,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    },
+    "CheckPatientType.csv": {
+        "original_rows": 242,
+        "saved_rows": 242,
+        "columns": 8,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    },
+    "Fill_Information.csv": {
+        "original_rows": 14,
+        "saved_rows": 14,
+        "columns": 8,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    },
+    "MedicalRecord1.csv": {
+        "original_rows": 84,
+        "saved_rows": 84,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    },
+    "MedicalRecord2.csv": {
+        "original_rows": 28,
+        "saved_rows": 28,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    },
+    "MedicalRecord3.csv": {
+        "original_rows": 10,
+        "saved_rows": 10,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    },
+    "MedicalRecord4.csv": {
+        "original_rows": 117,
+        "saved_rows": 117,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    },
+    "OutPatientDepartment.csv": {
+        "original_rows": 236,
+        "saved_rows": 236,
+        "columns": 7,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    },
+    "Triage.csv": {
+        "original_rows": 112,
+        "saved_rows": 112,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "column_names_trimmed": true,
+        "numeric_values_modified": false
+    }
+}

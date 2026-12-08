@@ -1,0 +1,123 @@
+[
+    {
+        "file": "CheckBloodPressure.csv",
+        "rows": 112,
+        "columns": 8,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": true,
+        "waiting_time_matches": 112,
+        "waiting_time_mismatches": 0,
+        "utilization_columns": [],
+        "los_columns": []
+    },
+    {
+        "file": "CheckPatientType.csv",
+        "rows": 242,
+        "columns": 8,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": true,
+        "waiting_time_matches": 242,
+        "waiting_time_mismatches": 0,
+        "utilization_columns": [],
+        "los_columns": []
+    },
+    {
+        "file": "Fill_Information.csv",
+        "rows": 14,
+        "columns": 8,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": true,
+        "waiting_time_matches": 14,
+        "waiting_time_mismatches": 0,
+        "utilization_columns": [],
+        "los_columns": []
+    },
+    {
+        "file": "MedicalRecord1.csv",
+        "rows": 84,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": true,
+        "waiting_time_matches": 84,
+        "waiting_time_mismatches": 0,
+        "utilization_columns": [
+            "Utilization %"
+        ],
+        "los_columns": []
+    },
+    {
+        "file": "MedicalRecord2.csv",
+        "rows": 28,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": true,
+        "waiting_time_matches": 28,
+        "waiting_time_mismatches": 0,
+        "utilization_columns": [
+            "Utilization %"
+        ],
+        "los_columns": []
+    },
+    {
+        "file": "MedicalRecord3.csv",
+        "rows": 10,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": true,
+        "waiting_time_matches": 10,
+        "waiting_time_mismatches": 0,
+        "utilization_columns": [
+            "Utilization %"
+        ],
+        "los_columns": []
+    },
+    {
+        "file": "MedicalRecord4.csv",
+        "rows": 117,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": true,
+        "waiting_time_matches": 117,
+        "waiting_time_mismatches": 0,
+        "utilization_columns": [
+            "Utilization %"
+        ],
+        "los_columns": []
+    },
+    {
+        "file": "OutPatientDepartment.csv",
+        "rows": 236,
+        "columns": 7,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": false,
+        "waiting_time_matches": null,
+        "waiting_time_mismatches": null,
+        "utilization_columns": [],
+        "los_columns": [
+            "Length of Stay (min)",
+            "LOS without Queues (min)"
+        ]
+    },
+    {
+        "file": "Triage.csv",
+        "rows": 112,
+        "columns": 10,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "waiting_time_checked": true,
+        "waiting_time_matches": 112,
+        "waiting_time_mismatches": 0,
+        "utilization_columns": [
+            "Utilization %"
+        ],
+        "los_columns": []
+    }
+]

@@ -1,0 +1,9 @@
+PARAMETER,TOTAL_PATIENTS,ELIGIBLE_PATIENTS,NOT_ELIGIBLE
+Glucose,416,378,38
+Hemoglobin A1c/Hemoglobin.total in Blood,339,322,17
+Systolic Blood Pressure,1171,1168,3
+Diastolic Blood Pressure,1171,1168,3
+Body Mass Index,1134,1124,10
+Heart rate,1171,1168,3
+Creatinine,416,378,38
+Total Cholesterol,728,602,126
