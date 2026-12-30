@@ -3,7 +3,7 @@ frontend/.env
 .venv/
 __pycache__/
 *.pyc
-ml/artifacts/*.joblib
+artifacts/
 frontend/node_modules/
 frontend/dist/
 .pytest_cache/
