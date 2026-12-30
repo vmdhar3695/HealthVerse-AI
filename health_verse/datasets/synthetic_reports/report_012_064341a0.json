@@ -1,0 +1,70 @@
+{
+  "report_id": "SYN-RPT-012",
+  "patient_id": "064341a0-60ed-4d68-88a7-5c730572d285",
+  "gender": "M",
+  "birthdate": "1958-11-02",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 110.0,
+      "unit": "mmHg",
+      "date": "2020-01-06"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 72.0,
+      "unit": "mmHg",
+      "date": "2020-01-06"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 68.0,
+      "unit": "/min",
+      "date": "2020-01-06"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 31.8,
+      "unit": "kg/m2",
+      "date": "2020-01-06"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 82.7,
+      "unit": "mg/dL",
+      "date": "2017-11-07"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 164.4,
+      "unit": "mg/dL",
+      "date": "2017-12-25"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 77.6,
+      "unit": "mg/dL",
+      "date": "2017-12-25"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 65.0,
+      "unit": "mg/dL",
+      "date": "2017-12-25"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 109.3,
+      "unit": "mg/dL",
+      "date": "2017-12-25"
+    }
+  },
+  "conditions": [
+    "Body mass index 30+ - obesity (finding)",
+    "Chronic congestive heart failure (disorder)"
+  ],
+  "medications": [
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet [Toprol]",
+    "Furosemide 40 MG Oral Tablet"
+  ]
+}

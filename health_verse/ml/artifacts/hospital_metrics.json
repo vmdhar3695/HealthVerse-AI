@@ -1,0 +1,21 @@
+{
+  "target": "arrival-to-exit duration, not pure waiting time",
+  "records": 719,
+  "mae": 3.149,
+  "median_baseline_mae": 11.2321,
+  "variable_queue_stages": [
+    "CheckPatientType",
+    "MedicalRecord4",
+    "Triage"
+  ],
+  "zero_queue_stages": [
+    "CheckBloodPressure",
+    "Fill_Information",
+    "MedicalRecord1",
+    "MedicalRecord2",
+    "MedicalRecord3"
+  ],
+  "excluded_files": [
+    "OutPatientDepartment (arrival timestamp absent)"
+  ]
+}

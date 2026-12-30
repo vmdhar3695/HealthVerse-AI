@@ -1,0 +1,76 @@
+{
+  "report_id": "SYN-RPT-009",
+  "patient_id": "0522e580-6775-49f5-b471-b39624280402",
+  "gender": "F",
+  "birthdate": "1951-10-11",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 133.0,
+      "unit": "mmHg",
+      "date": "2015-12-31"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 77.0,
+      "unit": "mmHg",
+      "date": "2015-12-31"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 89.0,
+      "unit": "/min",
+      "date": "2015-12-31"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 28.3,
+      "unit": "kg/m2",
+      "date": "2015-12-31"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 86.0,
+      "unit": "mg/dL",
+      "date": "2016-04-27"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 186.9,
+      "unit": "mg/dL",
+      "date": "2013-12-19"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 62.2,
+      "unit": "mg/dL",
+      "date": "2013-12-19"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 98.7,
+      "unit": "mg/dL",
+      "date": "2013-12-19"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 130.4,
+      "unit": "mg/dL",
+      "date": "2013-12-19"
+    }
+  },
+  "conditions": [
+    "Body mass index 30+ - obesity (finding)",
+    "Malignant neoplasm of breast (disorder)",
+    "Acute viral pharyngitis (disorder)",
+    "Fracture subluxation of wrist",
+    "Polyp of colon"
+  ],
+  "medications": [
+    "Acetaminophen 325 MG / oxyCODONE Hydrochloride 5 MG Oral Tablet",
+    "Naproxen sodium 220 MG Oral Tablet",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet [Toprol]",
+    "Furosemide 40 MG Oral Tablet",
+    "10 ML Furosemide 10 MG/ML Injection"
+  ]
+}

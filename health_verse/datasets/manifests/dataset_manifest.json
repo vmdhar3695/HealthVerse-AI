@@ -1,0 +1,40 @@
+{
+  "project": "HealthVerse AI",
+  "datasets": [
+    {
+      "name": "Synthea Synthetic EHR",
+      "module": "HealthTwin + Digital Health Passport",
+      "path": "HealthTwin/Cleaned_Data",
+      "files": ["patients.csv", "encounters.csv", "observations.csv", "conditions.csv", "medications.csv"],
+      "status": "local_cleaned"
+    },
+    {
+      "name": "India OSM Healthcare Facilities",
+      "module": "Rural Healthcare Access",
+      "path": "RuralHealthLocator/Data_Cleaned/india_healthcare_facilities_cleaned.geojson",
+      "records": 140464,
+      "status": "local_cleaned"
+    },
+    {
+      "name": "Indian Government Health Schemes",
+      "module": "Rural Healthcare Access",
+      "path": "RuralHealthLocator/Data_Raw/government_schemes/india_government_health_schemes.csv",
+      "records": 13,
+      "status": "local_verified"
+    },
+    {
+      "name": "Zenodo Emergency Healthcare Services",
+      "module": "Smart Hospital Management",
+      "path": "AIHospitalQueueOptimizer/Data_Cleaned",
+      "records": 955,
+      "status": "local_cleaned"
+    },
+    {
+      "name": "Synthetic Medical Report PDFs + Ground Truth JSON",
+      "module": "Digital Health Passport + RAG",
+      "path": "datasets/synthetic_reports",
+      "records": 12,
+      "status": "generated"
+    }
+  ]
+}

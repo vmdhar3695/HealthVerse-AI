@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "reports_generated": 12,
+    "total_ground_truth_labs": 115,
+    "exact_numeric_extractions": 115,
+    "numeric_extraction_accuracy": 1.0,
+    "output_dir": "datasets\\synthetic_reports"
+  },
+  "files": [
+    {
+      "pdf": "report_001_0149d553.pdf",
+      "ground_truth": "report_001_0149d553.json",
+      "patient_id": "0149d553-f571-4e99-867e-fcb9625d07c2",
+      "lab_count": 10
+    },
+    {
+      "pdf": "report_002_01e1f394.pdf",
+      "ground_truth": "report_002_01e1f394.json",
+      "patient_id": "01e1f394-7219-4189-bceb-3cbd90cff90b",
+      "lab_count": 10
+    },
+    {
+      "pdf": "report_003_023a7d29.pdf",
+      "ground_truth": "report_003_023a7d29.json",
+      "patient_id": "023a7d29-32b3-4db5-89c8-b88bd7582ec0",
+      "lab_count": 10
+    },
+    {
+      "pdf": "report_004_02f9aadd.pdf",
+      "ground_truth": "report_004_02f9aadd.json",
+      "patient_id": "02f9aadd-72de-4b20-b381-f4c3b1cf7aa3",
+      "lab_count": 10
+    },
+    {
+      "pdf": "report_005_0325261f.pdf",
+      "ground_truth": "report_005_0325261f.json",
+      "patient_id": "0325261f-61eb-46f8-acc6-89d15053fecd",
+      "lab_count": 10
+    },
+    {
+      "pdf": "report_006_03612a7e.pdf",
+      "ground_truth": "report_006_03612a7e.json",
+      "patient_id": "03612a7e-6460-4ef6-9528-59d60f970b93",
+      "lab_count": 9
+    },
+    {
+      "pdf": "report_007_0447625b.pdf",
+      "ground_truth": "report_007_0447625b.json",
+      "patient_id": "0447625b-b860-483c-9f30-17ed375b1493",
+      "lab_count": 9
+    },
+    {
+      "pdf": "report_008_04a29a39.pdf",
+      "ground_truth": "report_008_04a29a39.json",
+      "patient_id": "04a29a39-c12f-480b-9521-f2d20559089f",
+      "lab_count": 10
+    },
+    {
+      "pdf": "report_009_0522e580.pdf",
+      "ground_truth": "report_009_0522e580.json",
+      "patient_id": "0522e580-6775-49f5-b471-b39624280402",
+      "lab_count": 9
+    },
+    {
+      "pdf": "report_010_058590f8.pdf",
+      "ground_truth": "report_010_058590f8.json",
+      "patient_id": "058590f8-c0f3-40c1-ac80-246437499d5d",
+      "lab_count": 10
+    },
+    {
+      "pdf": "report_011_0606d624.pdf",
+      "ground_truth": "report_011_0606d624.json",
+      "patient_id": "0606d624-7695-41e2-96f0-0b5d3578ae24",
+      "lab_count": 9
+    },
+    {
+      "pdf": "report_012_064341a0.pdf",
+      "ground_truth": "report_012_064341a0.json",
+      "patient_id": "064341a0-60ed-4d68-88a7-5c730572d285",
+      "lab_count": 9
+    }
+  ]
+}

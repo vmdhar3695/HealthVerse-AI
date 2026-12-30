@@ -1,0 +1,81 @@
+{
+  "report_id": "SYN-RPT-004",
+  "patient_id": "02f9aadd-72de-4b20-b381-f4c3b1cf7aa3",
+  "gender": "M",
+  "birthdate": "1942-05-23",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 119.0,
+      "unit": "mmHg",
+      "date": "2005-10-01"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 87.0,
+      "unit": "mmHg",
+      "date": "2005-10-01"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 96.0,
+      "unit": "/min",
+      "date": "2005-10-01"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 27.9,
+      "unit": "kg/m2",
+      "date": "2005-10-01"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 118.0,
+      "unit": "mg/dL",
+      "date": "2005-10-01"
+    },
+    "4548-4": {
+      "label": "Hemoglobin A1c",
+      "value": 7.0,
+      "unit": "%",
+      "date": "2005-10-01"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 234.9,
+      "unit": "mg/dL",
+      "date": "2005-10-01"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 54.7,
+      "unit": "mg/dL",
+      "date": "2005-10-01"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 145.6,
+      "unit": "mg/dL",
+      "date": "2005-10-01"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 172.9,
+      "unit": "mg/dL",
+      "date": "2005-10-01"
+    }
+  },
+  "conditions": [
+    "Seizure disorder",
+    "History of single seizure (situation)",
+    "Body mass index 30+ - obesity (finding)",
+    "Diabetes",
+    "Hypertension"
+  ],
+  "medications": [
+    "Atenolol 50 MG / Chlorthalidone 25 MG Oral Tablet",
+    "Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet",
+    "Leucovorin 100 MG Injection",
+    "10 ML oxaliplatin 5 MG/ML Injection"
+  ]
+}

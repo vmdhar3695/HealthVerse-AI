@@ -1,0 +1,241 @@
+{
+  "E1_E3_healthtwin_risk_calibration": {
+    "diabetes": {
+      "landmarks": 9875,
+      "positive_landmarks": 143,
+      "unique_patients": 813,
+      "positive_patients": 64,
+      "horizon_days": 1825,
+      "logistic": {
+        "auroc": 0.6157,
+        "auprc": 0.024,
+        "brier_raw": 0.0143,
+        "brier_cal": 0.0142,
+        "ece_raw": 0.0002,
+        "ece_cal": 0.0001
+      },
+      "forest": {
+        "auroc": 0.6492,
+        "auprc": 0.028,
+        "brier_raw": 0.0142,
+        "brier_cal": 0.0142,
+        "ece_raw": 0.0002,
+        "ece_cal": 0.0001
+      },
+      "xgboost": {
+        "auroc": 0.689,
+        "auprc": 0.0341,
+        "brier_raw": 0.0141,
+        "brier_cal": 0.0142,
+        "ece_raw": 0.0004,
+        "ece_cal": 0.0003
+      },
+      "best_model": "xgboost",
+      "status": "synthetic_longitudinal_5y_research"
+    },
+    "prediabetes": {
+      "landmarks": 7465,
+      "positive_landmarks": 553,
+      "unique_patients": 763,
+      "positive_patients": 248,
+      "horizon_days": 1825,
+      "logistic": {
+        "auroc": 0.5342,
+        "auprc": 0.0789,
+        "brier_raw": 0.0687,
+        "brier_cal": 0.0684,
+        "ece_raw": 0.0081,
+        "ece_cal": 0.0008
+      },
+      "forest": {
+        "auroc": 0.6446,
+        "auprc": 0.1095,
+        "brier_raw": 0.0673,
+        "brier_cal": 0.0676,
+        "ece_raw": 0.0002,
+        "ece_cal": 0.0047
+      },
+      "xgboost": {
+        "auroc": 0.6466,
+        "auprc": 0.1084,
+        "brier_raw": 0.0675,
+        "brier_cal": 0.0678,
+        "ece_raw": 0.0041,
+        "ece_cal": 0.0021
+      },
+      "best_model": "xgboost",
+      "status": "synthetic_longitudinal_5y_research"
+    },
+    "hyperlipidemia": {
+      "landmarks": 9741,
+      "positive_landmarks": 280,
+      "unique_patients": 820,
+      "positive_patients": 127,
+      "horizon_days": 1825,
+      "logistic": {
+        "auroc": 0.7252,
+        "auprc": 0.0551,
+        "brier_raw": 0.0285,
+        "brier_cal": 0.0277,
+        "ece_raw": 0.0094,
+        "ece_cal": 0.0015
+      },
+      "forest": {
+        "auroc": 0.7414,
+        "auprc": 0.0549,
+        "brier_raw": 0.0275,
+        "brier_cal": 0.0278,
+        "ece_raw": 0.0024,
+        "ece_cal": 0.0029
+      },
+      "xgboost": {
+        "auroc": 0.7473,
+        "auprc": 0.0591,
+        "brier_raw": 0.0277,
+        "brier_cal": 0.0278,
+        "ece_raw": 0.0059,
+        "ece_cal": 0.0021
+      },
+      "best_model": "xgboost",
+      "status": "synthetic_longitudinal_5y_research"
+    },
+    "cvd_composite": {
+      "landmarks": 10103,
+      "positive_landmarks": 163,
+      "unique_patients": 813,
+      "positive_patients": 67,
+      "horizon_days": 1825,
+      "logistic": {
+        "auroc": 0.7594,
+        "auprc": 0.0929,
+        "brier_raw": 0.0151,
+        "brier_cal": 0.0154,
+        "ece_raw": 0.001,
+        "ece_cal": 0.0005
+      },
+      "forest": {
+        "auroc": 0.7551,
+        "auprc": 0.0727,
+        "brier_raw": 0.0154,
+        "brier_cal": 0.0156,
+        "ece_raw": 0.0004,
+        "ece_cal": 0.0009
+      },
+      "xgboost": {
+        "auroc": 0.7549,
+        "auprc": 0.0791,
+        "brier_raw": 0.0154,
+        "brier_cal": 0.0157,
+        "ece_raw": 0.002,
+        "ece_cal": 0.0017
+      },
+      "best_model": "logistic",
+      "status": "synthetic_longitudinal_5y_research"
+    },
+    "hypertension": {
+      "status": "abstained_synthetic_artifact",
+      "reason": "282 of 302 Synthea Hypertension diagnoses occur at age 18.09-18.15 (only 20 adult diagnoses >= 19), preventing reliable adult-onset longitudinal risk training on this sample alone."
+    }
+  },
+  "E4_vital_forecasting_vs_persistence": {
+    "sbp": {
+      "transitions": 4677,
+      "unique_patients": 865,
+      "ridge_mae": 9.16,
+      "persistence_mae": 11.6389,
+      "ridge_rmse": 11.4104,
+      "persistence_rmse": 14.7449,
+      "beats_persistence_mae": true
+    },
+    "dbp": {
+      "transitions": 4677,
+      "unique_patients": 865,
+      "ridge_mae": 4.5601,
+      "persistence_mae": 5.819,
+      "ridge_rmse": 5.6291,
+      "persistence_rmse": 7.2816,
+      "beats_persistence_mae": true
+    },
+    "bmi": {
+      "transitions": 4651,
+      "unique_patients": 864,
+      "ridge_mae": 0.2926,
+      "persistence_mae": 0.2652,
+      "ridge_rmse": 0.5462,
+      "persistence_rmse": 0.587,
+      "beats_persistence_mae": false
+    },
+    "hr": {
+      "transitions": 4651,
+      "unique_patients": 864,
+      "ridge_mae": 9.9074,
+      "persistence_mae": 12.821,
+      "ridge_rmse": 11.3875,
+      "persistence_rmse": 15.8289,
+      "beats_persistence_mae": true
+    }
+  },
+  "E5_causal_ate_recovery_dowhy": {
+    "cohort_size": 2500,
+    "true_ate_risk_diff": -0.0405,
+    "true_ate_empirical": -0.0372,
+    "naive_unadjusted_diff": -0.0657,
+    "dowhy_ipw_ate": -0.039,
+    "abs_recovery_error": 0.0015,
+    "naive_abs_error": 0.0252,
+    "placebo_refutation_new_effect": 0.0449,
+    "random_common_cause_new_effect": -0.039,
+    "assumptions": [
+      "No unmeasured confounding given {age, bmi_base} (synthetic DGP)",
+      "Positivity: 0 < P(T=1|X) < 1",
+      "Valid only for synthetic recovery verification; NOT real-world clinical causal effect"
+    ]
+  },
+  "E6_passport_rag_evaluation": {
+    "reports_evaluated": 12,
+    "total_ground_truth_labs": 115,
+    "exact_numeric_extractions": 115,
+    "numeric_extraction_accuracy": 1.0,
+    "answerable_citation_rate": 1.0,
+    "unanswerable_abstention_rate": 0.9167
+  },
+  "E7_hospital_queue_priority_vs_fifo": {
+    "scenario": "arrivals=15/hr, doctors=3, service=10min, emergency_share=15%",
+    "duration_regression": {
+      "target": "arrival-to-exit duration, not pure waiting time",
+      "records": 719,
+      "mae": 3.149,
+      "median_baseline_mae": 11.2321,
+      "variable_queue_stages": [
+        "CheckPatientType",
+        "MedicalRecord4",
+        "Triage"
+      ],
+      "zero_queue_stages": [
+        "CheckBloodPressure",
+        "Fill_Information",
+        "MedicalRecord1",
+        "MedicalRecord2",
+        "MedicalRecord3"
+      ],
+      "excluded_files": [
+        "OutPatientDepartment (arrival timestamp absent)"
+      ]
+    },
+    "fifo": {
+      "mean_wait_minutes": 5.23,
+      "p95_wait_minutes": 18.22,
+      "emergency_mean_wait_minutes": 4.28,
+      "routine_mean_wait_minutes": 5.41,
+      "patients": 200
+    },
+    "priority_triage": {
+      "mean_wait_minutes": 5.23,
+      "p95_wait_minutes": 18.91,
+      "emergency_mean_wait_minutes": 1.85,
+      "routine_mean_wait_minutes": 5.87,
+      "patients": 200
+    },
+    "emergency_wait_reduction_min": 2.43
+  }
+}

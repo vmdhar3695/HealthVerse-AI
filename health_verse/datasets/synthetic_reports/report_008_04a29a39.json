@@ -1,0 +1,80 @@
+{
+  "report_id": "SYN-RPT-008",
+  "patient_id": "04a29a39-c12f-480b-9521-f2d20559089f",
+  "gender": "M",
+  "birthdate": "1951-10-14",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 109.0,
+      "unit": "mmHg",
+      "date": "2020-01-26"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 72.0,
+      "unit": "mmHg",
+      "date": "2020-01-26"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 84.0,
+      "unit": "/min",
+      "date": "2020-01-26"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 27.4,
+      "unit": "kg/m2",
+      "date": "2020-01-26"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 75.3,
+      "unit": "mg/dL",
+      "date": "2020-01-26"
+    },
+    "4548-4": {
+      "label": "Hemoglobin A1c",
+      "value": 5.9,
+      "unit": "%",
+      "date": "2020-01-26"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 176.9,
+      "unit": "mg/dL",
+      "date": "2020-01-26"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 61.9,
+      "unit": "mg/dL",
+      "date": "2020-01-26"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 87.6,
+      "unit": "mg/dL",
+      "date": "2020-01-26"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 137.3,
+      "unit": "mg/dL",
+      "date": "2020-01-26"
+    }
+  },
+  "conditions": [
+    "Prediabetes",
+    "Anemia (disorder)",
+    "Osteoarthritis of knee",
+    "Viral sinusitis (disorder)",
+    "Acute viral pharyngitis (disorder)"
+  ],
+  "medications": [
+    "Vitamin B 12 5 MG/ML Injectable Solution",
+    "Naproxen sodium 220 MG Oral Tablet",
+    "Ibuprofen 200 MG Oral Tablet"
+  ]
+}

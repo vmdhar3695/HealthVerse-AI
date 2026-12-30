@@ -1,0 +1,76 @@
+{
+  "report_id": "SYN-RPT-007",
+  "patient_id": "0447625b-b860-483c-9f30-17ed375b1493",
+  "gender": "F",
+  "birthdate": "1961-03-14",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 117.0,
+      "unit": "mmHg",
+      "date": "2019-04-30"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 79.0,
+      "unit": "mmHg",
+      "date": "2019-04-30"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 72.0,
+      "unit": "/min",
+      "date": "2019-04-30"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 27.8,
+      "unit": "kg/m2",
+      "date": "2019-04-30"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 64.7,
+      "unit": "mg/dL",
+      "date": "2020-04-26"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 177.1,
+      "unit": "mg/dL",
+      "date": "2020-04-26"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 56.9,
+      "unit": "mg/dL",
+      "date": "2020-04-26"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 123.6,
+      "unit": "mg/dL",
+      "date": "2020-04-26"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 152.7,
+      "unit": "mg/dL",
+      "date": "2020-04-26"
+    }
+  },
+  "conditions": [
+    "Chronic sinusitis (disorder)",
+    "Miscarriage in first trimester",
+    "Body mass index 30+ - obesity (finding)",
+    "Acute bronchitis (disorder)",
+    "Hyperlipidemia"
+  ],
+  "medications": [
+    "1 ML medroxyprogesterone acetate 150 MG/ML Injection",
+    "Natazia 28 Day Pack",
+    "Acetaminophen 325 MG Oral Tablet",
+    "Simvastatin 10 MG Oral Tablet",
+    "1 ML Epinephrine 1 MG/ML Injection"
+  ]
+}
