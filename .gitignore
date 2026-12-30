@@ -10,3 +10,8 @@ __pycache__/
 # Virtual environment
 venv/
 .env
+
+AIHospitalQueueOptimizer/
+HealthTwin/
+HealthVerse-AI/
+RuralHealthLocator/
