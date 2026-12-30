@@ -1,0 +1,10 @@
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+frontend/node_modules
+frontend/dist
+**/__pycache__
+.venv
+.pytest_cache
+**/*service-account*.json

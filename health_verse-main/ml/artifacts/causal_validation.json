@@ -1,0 +1,16 @@
+{
+  "cohort_size": 2500,
+  "true_ate_risk_diff": -0.0405,
+  "true_ate_empirical": -0.0372,
+  "naive_unadjusted_diff": -0.0657,
+  "dowhy_ipw_ate": -0.039,
+  "abs_recovery_error": 0.0015,
+  "naive_abs_error": 0.0252,
+  "placebo_refutation_new_effect": 0.04,
+  "random_common_cause_new_effect": -0.039,
+  "assumptions": [
+    "No unmeasured confounding given {age, bmi_base} (synthetic DGP)",
+    "Positivity: 0 < P(T=1|X) < 1",
+    "Valid only for synthetic recovery verification; NOT real-world clinical causal effect"
+  ]
+}

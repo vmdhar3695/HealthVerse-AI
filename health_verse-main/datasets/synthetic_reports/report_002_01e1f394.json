@@ -1,0 +1,82 @@
+{
+  "report_id": "SYN-RPT-002",
+  "patient_id": "01e1f394-7219-4189-bceb-3cbd90cff90b",
+  "gender": "F",
+  "birthdate": "1967-07-14",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 134.0,
+      "unit": "mmHg",
+      "date": "2019-07-26"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 80.0,
+      "unit": "mmHg",
+      "date": "2019-07-26"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 63.0,
+      "unit": "/min",
+      "date": "2019-07-26"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 30.2,
+      "unit": "kg/m2",
+      "date": "2019-07-26"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 69.9,
+      "unit": "mg/dL",
+      "date": "2019-07-26"
+    },
+    "4548-4": {
+      "label": "Hemoglobin A1c",
+      "value": 6.0,
+      "unit": "%",
+      "date": "2019-07-26"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 178.6,
+      "unit": "mg/dL",
+      "date": "2017-07-14"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 72.0,
+      "unit": "mg/dL",
+      "date": "2017-07-14"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 81.1,
+      "unit": "mg/dL",
+      "date": "2017-07-14"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 127.8,
+      "unit": "mg/dL",
+      "date": "2017-07-14"
+    }
+  },
+  "conditions": [
+    "Prediabetes",
+    "Normal pregnancy",
+    "Streptococcal sore throat (disorder)",
+    "Antepartum eclampsia",
+    "Second degree burn"
+  ],
+  "medications": [
+    "Penicillin V Potassium 500 MG Oral Tablet",
+    "Yaz 28 Day Pack",
+    "Amoxicillin 500 MG Oral Tablet",
+    "Acetaminophen 325 MG / oxyCODONE Hydrochloride 5 MG Oral Tablet",
+    "Ibuprofen 200 MG Oral Tablet"
+  ]
+}

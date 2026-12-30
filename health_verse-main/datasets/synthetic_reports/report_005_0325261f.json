@@ -1,0 +1,82 @@
+{
+  "report_id": "SYN-RPT-005",
+  "patient_id": "0325261f-61eb-46f8-acc6-89d15053fecd",
+  "gender": "F",
+  "birthdate": "1922-02-14",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 118.0,
+      "unit": "mmHg",
+      "date": "2007-06-26"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 77.0,
+      "unit": "mmHg",
+      "date": "2007-06-26"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 77.0,
+      "unit": "/min",
+      "date": "2007-06-26"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 30.4,
+      "unit": "kg/m2",
+      "date": "2007-06-26"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 93.2,
+      "unit": "mg/dL",
+      "date": "2007-09-01"
+    },
+    "4548-4": {
+      "label": "Hemoglobin A1c",
+      "value": 3.1,
+      "unit": "%",
+      "date": "2007-06-26"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 182.5,
+      "unit": "mg/dL",
+      "date": "2007-06-26"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 60.3,
+      "unit": "mg/dL",
+      "date": "2007-06-26"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 93.6,
+      "unit": "mg/dL",
+      "date": "2007-06-26"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 143.3,
+      "unit": "mg/dL",
+      "date": "2007-06-26"
+    }
+  },
+  "conditions": [
+    "Cardiac Arrest",
+    "History of cardiac arrest (situation)",
+    "Prediabetes",
+    "Miscarriage in first trimester",
+    "Diabetes"
+  ],
+  "medications": [
+    "Vitamin B 12 5 MG/ML Injectable Solution",
+    "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+    "Atenolol 50 MG / Chlorthalidone 25 MG Oral Tablet",
+    "Simvastatin 10 MG Oral Tablet",
+    "60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler"
+  ]
+}

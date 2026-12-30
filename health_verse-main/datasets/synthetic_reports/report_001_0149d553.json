@@ -1,0 +1,82 @@
+{
+  "report_id": "SYN-RPT-001",
+  "patient_id": "0149d553-f571-4e99-867e-fcb9625d07c2",
+  "gender": "F",
+  "birthdate": "1979-06-21",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 124.0,
+      "unit": "mmHg",
+      "date": "2019-06-27"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 80.0,
+      "unit": "mmHg",
+      "date": "2019-06-27"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 66.0,
+      "unit": "/min",
+      "date": "2019-06-27"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 45.6,
+      "unit": "kg/m2",
+      "date": "2019-06-27"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 85.6,
+      "unit": "mg/dL",
+      "date": "2019-06-27"
+    },
+    "4548-4": {
+      "label": "Hemoglobin A1c",
+      "value": 6.0,
+      "unit": "%",
+      "date": "2019-06-27"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 191.0,
+      "unit": "mg/dL",
+      "date": "2016-09-08"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 76.4,
+      "unit": "mg/dL",
+      "date": "2016-09-08"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 88.5,
+      "unit": "mg/dL",
+      "date": "2016-09-08"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 130.8,
+      "unit": "mg/dL",
+      "date": "2016-09-08"
+    }
+  },
+  "conditions": [
+    "Body mass index 30+ - obesity (finding)",
+    "Body mass index 40+ - severely obese (finding)",
+    "Prediabetes",
+    "Anemia (disorder)",
+    "Normal pregnancy"
+  ],
+  "medications": [
+    "Errin 28 Day Pack",
+    "Naproxen sodium 220 MG Oral Tablet",
+    "Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet",
+    "Mirena 52 MG Intrauterine System",
+    "Jolivette 28 Day Pack"
+  ]
+}

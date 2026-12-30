@@ -1,0 +1,76 @@
+{
+  "report_id": "SYN-RPT-006",
+  "patient_id": "03612a7e-6460-4ef6-9528-59d60f970b93",
+  "gender": "M",
+  "birthdate": "1947-03-12",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 124.0,
+      "unit": "mmHg",
+      "date": "2014-06-18"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 81.0,
+      "unit": "mmHg",
+      "date": "2014-06-18"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 73.0,
+      "unit": "/min",
+      "date": "2014-06-18"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 27.8,
+      "unit": "kg/m2",
+      "date": "2014-06-18"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 71.8,
+      "unit": "mg/dL",
+      "date": "2014-09-16"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 167.3,
+      "unit": "mg/dL",
+      "date": "2012-06-06"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 66.5,
+      "unit": "mg/dL",
+      "date": "2012-06-06"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 75.8,
+      "unit": "mg/dL",
+      "date": "2012-06-06"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 124.7,
+      "unit": "mg/dL",
+      "date": "2012-06-06"
+    }
+  },
+  "conditions": [
+    "Chronic sinusitis (disorder)",
+    "Appendicitis",
+    "History of appendectomy",
+    "Acute viral pharyngitis (disorder)",
+    "Viral sinusitis (disorder)"
+  ],
+  "medications": [
+    "Naproxen sodium 220 MG Oral Tablet",
+    "Penicillin V Potassium 500 MG Oral Tablet",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet [Toprol]",
+    "Furosemide 40 MG Oral Tablet",
+    "Acetaminophen 325 MG Oral Tablet"
+  ]
+}

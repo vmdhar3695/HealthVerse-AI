@@ -1,0 +1,13 @@
+{
+  "project": "HealthVerse AI (CSM-A05)",
+  "primary_research_module": "HealthTwin",
+  "experiments": [
+    {"id": "E1", "question": "Algorithm comparison (Logistic Regression vs Random Forest vs XGBoost)"},
+    {"id": "E2", "question": "RQ1: Static latest features vs Longitudinal 5-year features"},
+    {"id": "E3", "question": "RQ2: Raw vs Sigmoid-calibrated probability ECE and Brier"},
+    {"id": "E4", "question": "RQ3: Uncertainty/missingness-aware abstention coverage vs error"},
+    {"id": "E5", "question": "RQ4: DoWhy IPW ATE recovery on synthetic intervention cohort"},
+    {"id": "E6", "question": "Digital Passport numeric extraction, faithfulness, and abstention"},
+    {"id": "E7", "question": "Smart Hospital Priority Triage vs FIFO SimPy queue efficiency"}
+  ]
+}

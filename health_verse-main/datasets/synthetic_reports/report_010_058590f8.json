@@ -1,0 +1,82 @@
+{
+  "report_id": "SYN-RPT-010",
+  "patient_id": "058590f8-c0f3-40c1-ac80-246437499d5d",
+  "gender": "F",
+  "birthdate": "1981-02-05",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 120.0,
+      "unit": "mmHg",
+      "date": "2018-04-26"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 89.0,
+      "unit": "mmHg",
+      "date": "2018-04-26"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 61.0,
+      "unit": "/min",
+      "date": "2018-04-26"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 29.8,
+      "unit": "kg/m2",
+      "date": "2018-04-26"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 96.5,
+      "unit": "mg/dL",
+      "date": "2018-04-26"
+    },
+    "4548-4": {
+      "label": "Hemoglobin A1c",
+      "value": 5.9,
+      "unit": "%",
+      "date": "2018-04-26"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 189.9,
+      "unit": "mg/dL",
+      "date": "2018-04-26"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 77.7,
+      "unit": "mg/dL",
+      "date": "2018-04-26"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 91.3,
+      "unit": "mg/dL",
+      "date": "2018-04-26"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 105.0,
+      "unit": "mg/dL",
+      "date": "2018-04-26"
+    }
+  },
+  "conditions": [
+    "Normal pregnancy",
+    "Prediabetes",
+    "Anemia (disorder)",
+    "Preeclampsia",
+    "Escherichia coli urinary tract infection"
+  ],
+  "medications": [
+    "ferrous sulfate 325 MG Oral Tablet",
+    "1 ML medroxyprogesterone acetate 150 MG/ML Injection",
+    "Jolivette 28 Day Pack",
+    "Trinessa 28 Day Pack",
+    "Nitrofurantoin 5 MG/ML Oral Suspension"
+  ]
+}

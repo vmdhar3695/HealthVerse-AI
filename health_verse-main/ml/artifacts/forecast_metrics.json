@@ -1,0 +1,38 @@
+{
+  "sbp": {
+    "transitions": 4677,
+    "unique_patients": 865,
+    "ridge_mae": 9.16,
+    "persistence_mae": 11.6389,
+    "ridge_rmse": 11.4104,
+    "persistence_rmse": 14.7449,
+    "beats_persistence_mae": true
+  },
+  "dbp": {
+    "transitions": 4677,
+    "unique_patients": 865,
+    "ridge_mae": 4.5601,
+    "persistence_mae": 5.819,
+    "ridge_rmse": 5.6291,
+    "persistence_rmse": 7.2816,
+    "beats_persistence_mae": true
+  },
+  "bmi": {
+    "transitions": 4651,
+    "unique_patients": 864,
+    "ridge_mae": 0.2926,
+    "persistence_mae": 0.2652,
+    "ridge_rmse": 0.5462,
+    "persistence_rmse": 0.587,
+    "beats_persistence_mae": false
+  },
+  "hr": {
+    "transitions": 4651,
+    "unique_patients": 864,
+    "ridge_mae": 9.9074,
+    "persistence_mae": 12.821,
+    "ridge_rmse": 11.3875,
+    "persistence_rmse": 15.8289,
+    "beats_persistence_mae": true
+  }
+}

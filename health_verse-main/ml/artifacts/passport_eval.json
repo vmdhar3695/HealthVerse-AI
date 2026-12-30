@@ -1,0 +1,9 @@
+{
+  "reports_evaluated": 12,
+  "total_ground_truth_labs": 115,
+  "exact_numeric_extractions": 115,
+  "numeric_extraction_accuracy": 1.0,
+  "answerable_citation_rate": 1.0,
+  "mean_claim_support_rate": 1.0,
+  "unanswerable_abstention_rate": 0.9167
+}

@@ -1,0 +1,82 @@
+{
+  "report_id": "SYN-RPT-003",
+  "patient_id": "023a7d29-32b3-4db5-89c8-b88bd7582ec0",
+  "gender": "F",
+  "birthdate": "1922-02-14",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 134.0,
+      "unit": "mmHg",
+      "date": "2019-11-12"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 76.0,
+      "unit": "mmHg",
+      "date": "2019-11-12"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 67.0,
+      "unit": "/min",
+      "date": "2019-11-12"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 30.2,
+      "unit": "kg/m2",
+      "date": "2019-11-12"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 96.1,
+      "unit": "mg/dL",
+      "date": "2020-03-03"
+    },
+    "4548-4": {
+      "label": "Hemoglobin A1c",
+      "value": 6.2,
+      "unit": "%",
+      "date": "2019-11-12"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 196.3,
+      "unit": "mg/dL",
+      "date": "2020-03-03"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 66.9,
+      "unit": "mg/dL",
+      "date": "2020-03-03"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 142.5,
+      "unit": "mg/dL",
+      "date": "2020-03-03"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 127.2,
+      "unit": "mg/dL",
+      "date": "2020-03-03"
+    }
+  },
+  "conditions": [
+    "Prediabetes",
+    "Anemia (disorder)",
+    "Hyperlipidemia",
+    "Chronic sinusitis (disorder)",
+    "Atrial Fibrillation"
+  ],
+  "medications": [
+    "Simvastatin 10 MG Oral Tablet",
+    "Warfarin Sodium 5 MG Oral Tablet",
+    "Verapamil Hydrochloride 40 MG",
+    "Digoxin 0.125 MG Oral Tablet",
+    "Acetaminophen 325 MG Oral Tablet"
+  ]
+}

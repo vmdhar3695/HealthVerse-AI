@@ -1,0 +1,76 @@
+{
+  "report_id": "SYN-RPT-011",
+  "patient_id": "0606d624-7695-41e2-96f0-0b5d3578ae24",
+  "gender": "M",
+  "birthdate": "1947-11-26",
+  "labs": {
+    "8480-6": {
+      "label": "Systolic Blood Pressure",
+      "value": 121.0,
+      "unit": "mmHg",
+      "date": "2002-12-25"
+    },
+    "8462-4": {
+      "label": "Diastolic Blood Pressure",
+      "value": 85.0,
+      "unit": "mmHg",
+      "date": "2002-12-25"
+    },
+    "8867-4": {
+      "label": "Heart Rate",
+      "value": 92.0,
+      "unit": "/min",
+      "date": "2002-12-25"
+    },
+    "39156-5": {
+      "label": "Body Mass Index (BMI)",
+      "value": 30.5,
+      "unit": "kg/m2",
+      "date": "2002-12-25"
+    },
+    "2339-0": {
+      "label": "Glucose",
+      "value": 98.5,
+      "unit": "mg/dL",
+      "date": "2003-12-17"
+    },
+    "2093-3": {
+      "label": "Total Cholesterol",
+      "value": 185.9,
+      "unit": "mg/dL",
+      "date": "2002-12-29"
+    },
+    "2085-9": {
+      "label": "HDL Cholesterol",
+      "value": 62.3,
+      "unit": "mg/dL",
+      "date": "2002-12-29"
+    },
+    "18262-6": {
+      "label": "LDL Cholesterol",
+      "value": 105.1,
+      "unit": "mg/dL",
+      "date": "2002-12-29"
+    },
+    "2571-8": {
+      "label": "Triglycerides",
+      "value": 161.3,
+      "unit": "mg/dL",
+      "date": "2002-12-29"
+    }
+  },
+  "conditions": [
+    "Body mass index 30+ - obesity (finding)",
+    "Hyperlipidemia",
+    "Viral sinusitis (disorder)",
+    "Acute bronchitis (disorder)",
+    "Acute viral pharyngitis (disorder)"
+  ],
+  "medications": [
+    "Simvastatin 10 MG Oral Tablet",
+    "Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet",
+    "Acetaminophen 325 MG Oral Tablet",
+    "Penicillin V Potassium 500 MG Oral Tablet",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet [Toprol]"
+  ]
+}
