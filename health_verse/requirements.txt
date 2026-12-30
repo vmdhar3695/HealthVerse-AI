@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pymongo
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+joblib
+python-multipart
+pypdf
+simpy
+httpx
+pytest
