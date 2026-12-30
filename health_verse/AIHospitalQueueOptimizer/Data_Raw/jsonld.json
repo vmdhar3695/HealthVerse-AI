@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "name": "Synthetic Dataset of Emergency Healthcare Services",
+  "description": "Synthetic dataset of emergency services comprised of several CSV files generated using simulation software. This dataset is open for public use; please cite our work if used in research or applications.",
+  "creator": {
+    "@type": "Person",
+    "name": "Marco Ferreira"
+  },
+  "datePublished": "2024-11-13",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo"
+  }, 
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "identifier": "https://doi.org/10.5281/zenodo.14031713",
+  "isAccessibleForFree": true,
+  "conditionsOfAccess": "No restrictions. The dataset is freely accessible to all users.",
+  "accessMode": "textual",
+  "accessModeSufficient": ["textual"],
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Patient ID",
+      "description": "Unique identifier for each patient.",
+      "value": 12345
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Patient Type",
+      "description": "Classification of patient (e.g., 1, 4).",
+      "value": 4
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Medical Records Arrival Time",
+      "description": "Timestamp of the patient's first arrival in the medical record department.",
+      "value": "2024-11-13T09:00:00Z"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Exiting Time",
+      "description": "Timestamp when the patient exits a Server.",
+      "value": "2024-11-13T10:00:00Z"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Waiting Time (min)",
+      "description": "Total waiting time before being attended to.",
+      "value": 15.2,
+      "unitText": "minutes"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Resource Used",
+      "description": "Resource (e.g., Operator) allocated to the patient.",
+      "value": "Operator A"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Utilization %",
+      "description": "Utilization rate of the resource as a percentage.",
+      "value": 78.3,
+      "unitText": "%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Queue Count Before Processing",
+      "description": "Number of patients in the queue before processing begins.",
+      "value": 12
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Queue Count After Processing",
+      "description": "Number of patients in the queue after processing ends.",
+      "value": 10
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Queue Difference",
+      "description": "Difference between the before and after queue counts.",
+      "value": -2
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Length of Stay (min)",
+      "description": "Total time spent in the simulation by the patient.",
+      "value": 35.4,
+      "unitText": "minutes"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "LOS without Queues (min)",
+      "description": "Length of stay excluding any queuing time.",
+      "value": 20.0,
+      "unitText": "minutes"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Satisfaction %",
+      "description": "Patient satisfaction rating based on their experience.",
+      "value": 90.5,
+      "unitText": "%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "New Patient?",
+      "description": "Indicates if this is a new patient or a returning one.",
+      "value": "Yes"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "CheckBloodPressure.csv",
+      "contentSize": "9 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "CheckPatientType.csv",
+      "contentSize": "19 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Fill_Information.csv",
+      "contentSize": "2 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "MedicalRecord1.csv",
+      "contentSize": "10 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "MedicalRecord2.csv",
+      "contentSize": "4 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "MedicalRecord3.csv",
+      "contentSize": "2 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "MedicalRecord4.csv",
+      "contentSize": "13 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "OutPatientDepartment.csv",
+      "contentSize": "18 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Triage.csv",
+      "contentSize": "13 KB",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "README.txt",
+      "contentSize": "4 KB",
+      "encodingFormat": "text/plain"
+    }
+  ]
+}
